@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PASANG — Tidebound Tactics</title>
+<meta name="description" content="A complete turn-based tactics game on a flooding reef causeway: grid movement, attack ranges, turn order, cover, flanking, abilities and an enemy force to defeat.">
+<style>
+  html, body {
+    margin: 0; min-height: 100%;
+    background: #081c2a;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, sans-serif;
+  }
+  #game {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    touch-action: none;
+    cursor: pointer;
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="PASANG, a turn-based tactics game: command five Causeway Wardens on a grid, move with blue tiles, attack red-bracketed foes, and defeat the raiders before the tide returns"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
